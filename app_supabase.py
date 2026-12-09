@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 import psycopg
 from psycopg.rows import dict_row
-from dotenv import load_dotenv
+from dotenv import load_dotenv  # para importar .env con el enlace al servidor
 
 os.chdir(os.path.dirname(__file__))
 
